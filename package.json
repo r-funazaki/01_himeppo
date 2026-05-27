@@ -1,16 +1,19 @@
 {
-  "name": "site1-himeppo-mock",
+  "name": "himeppo-tensei-uranai-mock",
   "version": "1.0.0",
-  "description": "姫っぽ転生占い - Node.js モックサーバ",
+  "description": "姫っぽ転生占い｜魂の鑑定書 - Node.js モックサーバー",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "node server.js"
   },
-  "engines": {
-    "node": ">=18"
-  },
+  "keywords": ["mock", "uranai", "diagnosis", "himeppo"],
+  "author": "",
+  "license": "ISC",
   "dependencies": {
     "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
